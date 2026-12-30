@@ -27,7 +27,6 @@ My portfolio demonstrates practical identity engineering, application integratio
 
 ## Upcoming Projects
 
-- SAML SSO Troubleshooting
 - Conditional Access Policies
 - Microsoft Graph API
 - SCIM User Provisioning
