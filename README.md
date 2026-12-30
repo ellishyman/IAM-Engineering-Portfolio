@@ -11,6 +11,7 @@ My portfolio demonstrates practical identity engineering, application integratio
 | Project | Technologies | Status |
 |---|---|---|
 | [SAML 2.0 Single Sign-On Implementation](./HIL-Lab-004-SAML-SSO) | Microsoft Entra ID, SAML 2.0, MFA | Completed |
+| [SAML SSO Troubleshooting](./HIL-Lab-005-SAML-Troubleshooting) | Microsoft Entra ID, SAML 2.0, Sign-in Logs, Incident Remediation | Completed |
 
 ## Technical Skills
 
